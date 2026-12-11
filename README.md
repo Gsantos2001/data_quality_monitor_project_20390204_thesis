@@ -233,7 +233,7 @@ python -m pytest -q
 ```text
 parent_directory/
 ├── data_quality_monitor_project_20390204_thesis/
-└── NYC_311_expiriments/
+└── NYC_311_experiments/
     └── nyc311_datasets/
         ├── nyc311_1000.csv
         ├── nyc311_10000.csv
@@ -241,7 +241,7 @@ parent_directory/
         └── nyc311_1000000.csv
 ```
 
-Η ονομασία NYC_311_expiriments διατηρείται για συμβατότητα με τις διαδρομές των προγραμμάτων.
+Η ονομασία NYC_311_experiments διατηρείται για συμβατότητα με τις διαδρομές των προγραμμάτων.
 
 ### Προγράμματα πειραματικής αξιολόγησης
 
